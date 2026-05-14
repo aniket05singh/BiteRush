@@ -70,7 +70,7 @@ tomato/
 
 ## Getting Started (Local Development)
 
-*(For full execution steps please consult `How To Run Project.pdf` provided in the root directory).*
+
 
 1. Check out the respective directories (`frontend`, `admin`, `backend`).
 2. Run `npm install` inside each to install its particular dependencies.
